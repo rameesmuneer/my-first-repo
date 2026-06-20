@@ -1,0 +1,7 @@
+About Me
+
+Name: [Ramees Muneer]
+
+IT Concept I Recently Learned: APIs (Application Programming Interfaces)
+
+Real-World Example: I use Uber to book a ride, and it shows a Google Map right inside the app. Uber doesn't build its own maps; it uses an API to talk to Google Maps and show the route.
